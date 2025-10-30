@@ -1,0 +1,7 @@
+{
+  "name": "League of Men - Veo Prompt Generator",
+  "description": "An app to generate unhinged, absurdly humorous Veo video prompts for the band 'The League of Men', based on their song title, lyrics, cover image, and other contextual media.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
